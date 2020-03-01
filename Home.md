@@ -9,7 +9,7 @@ MadGoat SSAA & Resolution Scale brings one of the best anti-aliasing techniques 
 * [2. Changelog](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/2.-Changelog)
 * [3. Roadmap](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/3.-Roadmap-&-Known-Issues)
 * [4. Compatibility](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/4.-Compatibility)
-* [5. Getting Started](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/5.-Component-Setup)
+* [5. Getting Started](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/5.-Getting-Started)
 * [6. Settings Explained](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/6.-Settings-Explained)
 * [7. SSAA and Post Processing](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/7.-SSAA-and-Post-Processing)
 * [8. SSAA and VR](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/8.-SSAA-and-VR)
