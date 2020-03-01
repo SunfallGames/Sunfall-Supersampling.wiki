@@ -1,5 +1,6 @@
 Coming in 2.1.0 - Spring 2020
 ------------------
+- **New Feature** - Support for URP 7.2.0+ camera stacking feature
 - **New Feature** - Support for rendering at fixed resolutions
 - **New Feature** - Support for temporal SSAA on Standard Pipeline
 - **New Feature** - Support for switching between non-vr and vr at runtime
