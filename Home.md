@@ -3,7 +3,7 @@
 MadGoat SSAA & Resolution Scale brings one of the best anti-aliasing techniques to your Unity3D project: be it a game, a VR application or an archviz presentation, now you can achieve stunning image quality with just one click!
 
 ### About the wiki
-Welcome to the official MadGoat SSAA & Resolution-Scale wiki! As everybody knows, our documentation used google docs in the past, but as it grown more and more complex, it became harder to maintain as a rich text document. This wiki aims to better organize the documentation and to facilitate easy navigation between its topics.
+Welcome to the official MadGoat SSAA & Resolution-Scale wiki! As everybody knows, our SSAA documentation used google docs in the past, but as it grown more and more complex, it became harder to maintain as a rich text document. This wiki aims to better organize the documentation and to facilitate easy navigation between its topics.
 
 ### Asset store links
 
