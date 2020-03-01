@@ -1,1 +1,15 @@
-Welcome to the MadGoat-SSAA-Resolution-Scale wiki!
+## Welcome to the MadGoat SSAA & Resolution-Scale wiki!
+MadGoat SSAA & Resolution Scale brings one of the best anti-aliasing techniques to your Unity3D project: be it a game, a VR application or an archviz presentation, now you can achieve stunning image quality with just one click!
+
+## Table of contents
+* [1. Wiki introduction](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/1.-MadGoat-SSAA-Wiki)
+* [2. Changelog](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/2.-Changelog)
+* [3. Roadmap](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/3.-Roadmap-&-Known-Issues)
+* [4. Component Setup](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/4.-Component-Setup)
+* [5. Settings Explained](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/5.-Settings-Explained)
+* [6. SSAA and Post Processing](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/6.-SSAA-and-Post-Processing)
+* [7. SSAA and VR](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/7.-SSAA-and-VR)
+* [8. Contact](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/8.-Contact)
+
+## Navigation
+[Next Page](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/2.-Changelog)
