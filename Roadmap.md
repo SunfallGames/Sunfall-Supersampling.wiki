@@ -4,6 +4,7 @@ Coming in 2.1.0 - Spring 2020
 - **New Feature** - Support for rendering at fixed resolutions
 - **New Feature** - Support for temporal SSAA on Standard Pipeline
 - **New Feature** - Support for switching between non-vr and vr at runtime
+- **New Feature** - Support for VR SinglePass Instanced rendering
 - API improvements
 - Runtime improvements
 
