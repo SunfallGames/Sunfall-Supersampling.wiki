@@ -15,3 +15,17 @@ Long term plans
 - Support for automatic setup on UniversalRP (when pipeline API allows it)
 - Downsampling filters on VR with LWRP/UniversalRP 
 - Downsampling filters on VR with HDRP
+
+Known issues
+------------------
+### HDRP
+- SSAA breaks overlapping camera support 
+- VR support is limited under HDRP at the moment
+
+### LWRP / Universal RP
+- There is no way to automatically set up a custom renderer to the LWRP/URP camera Instead it has to be manually selected in the camera inspector after adding the SSAA component.
+- VR support is limited under LWRP/URP at the moment
+
+### General
+- Temporal SuperSampling is not available under Built-In Pipeline at the moment
+
