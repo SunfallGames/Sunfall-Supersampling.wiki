@@ -13,6 +13,3 @@ MadGoat SSAA & Resolution Scale brings one of the best anti-aliasing techniques 
 * [6. SSAA and Post Processing](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/6.-SSAA-and-Post-Processing)
 * [7. SSAA and VR](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/7.-SSAA-and-VR)
 * [8. Contact](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/8.-Contact)
-
-## Navigation
-[Next Page](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/2.-Changelog)
