@@ -1,6 +1,5 @@
 Whats new in 2.0.5
 ------------------
-- Fixed issue causing SSAA to not render correctly on single pass instanced VR
 - Fixed issue causing SSAA to create multiple non parented cameras on adding component - introduced with 2.0.4 (oops!)
 - Fixed issue causing SSAA to throw errors when destroying the gameobject or removing the component while enabled
 - Fixed issue causing SSAA to throw null reference exception for one frame after opening the project
