@@ -13,5 +13,5 @@ Long term plans
 - Support for SSAA output dithering
 - Support for camera stacking on HDRP
 - Support for automatic setup on UniversalRP (when pipeline API allows it)
-- Downsampling on VR with LWRP/UniversalRP 
-- Downsampling on VR with HDRP
+- Downsampling filters on VR with LWRP/UniversalRP 
+- Downsampling filters on VR with HDRP
