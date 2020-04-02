@@ -23,4 +23,4 @@ Publisher Page: [Link](https://assetstore.unity.com/publishers/16131)
 * [9. Scripting API](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/9.-Scripting-API)
 * [Contact](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/Contact)
 
-Wiki as of MadGoat SSAA & Resolution Scale version 2.0.5
+Wiki as of MadGoat SSAA & Resolution Scale version 2.0.6
