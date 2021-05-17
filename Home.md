@@ -13,7 +13,7 @@ Sunfall Supersampling HDRP Addon: [Link](http://u3d.as/2yca)
 
 Sunfall Supersampling URP Addon: [Link](http://u3d.as/2ycb)
 
-Publisher Page: [Link](https://assetstore.unity.com/publishers/16131)
+Publisher Page: [Link](https://assetstore.unity.com/publishers/53387)
 
 ### Table of contents
 * [1. Wiki introduction](https://github.com/MadGoat-Studio/MadGoat-SSAA-Resolution-Scale/wiki/Home)
