@@ -1,4 +1,4 @@
-![](https://assetstorev1-prd-cdn.unity3d.com/key-image/7d3d0afd-8c00-4c46-89b0-0e9b969ac1e0.webp)
+![](https://i.imgur.com/oRTezmm.jpg)
 
 Sunfall Supersampling brings one of the best anti-aliasing techniques to your Unity3D project: be it a game, a VR application or an archviz presentation, now you can achieve stunning image quality with just one click!
 
