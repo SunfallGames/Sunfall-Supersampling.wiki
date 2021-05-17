@@ -11,7 +11,7 @@ Sunfall Supersampling: [Link](http://u3d.as/2xMS)
 
 Sunfall Supersampling HDRP Addon: [Link](http://u3d.as/2yca)
 
-Sunfall Supersampling URPAddon: [Link](http://u3d.as/2ycb)
+Sunfall Supersampling URP Addon: [Link](http://u3d.as/2ycb)
 
 Publisher Page: [Link](https://assetstore.unity.com/publishers/16131)
 
