@@ -7,11 +7,11 @@ Welcome to the official Sunfall Supersampling wiki! As everybody knows, our SSAA
 
 ### Asset store links
 
-Sunfall Supersampling: [Link](https://forum.unity.com/threads/released-madgoat-ssaa-and-resolution-scale.462860/)
+Sunfall Supersampling: [Link](http://u3d.as/2xMS)
 
-Sunfall Supersampling HDRP Addon: [Link](https://forum.unity.com/threads/released-madgoat-ssaa-and-resolution-scale.462860/)
+Sunfall Supersampling HDRP Addon: [Link](http://u3d.as/2yca)
 
-Sunfall Supersampling LWRP Addon: [Link](https://forum.unity.com/threads/released-madgoat-ssaa-and-resolution-scale.462860/)
+Sunfall Supersampling URPAddon: [Link](http://u3d.as/2ycb)
 
 Publisher Page: [Link](https://assetstore.unity.com/publishers/16131)
 
