@@ -28,4 +28,4 @@ Publisher Page: [Link](https://assetstore.unity.com/publishers/53387)
 * [9. Scripting API](https://github.com/SunfallGames/Sunfall-Supersampling/wiki/9.-Scripting-API)
 * [Contact](https://github.com/SunfallGames/Sunfall-Supersampling/wiki/Contact)
 
-Wiki as of Sunfall Supersampling version 2021.1.0
+Wiki as of Sunfall Supersampling version 2022.1
