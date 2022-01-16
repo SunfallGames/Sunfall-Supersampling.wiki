@@ -25,6 +25,7 @@ In order to make use of camera stacking for Universal Render Pipeline, **only th
 |Regular Base Camera + SSAA Top Camera|:x:|
 
 **NOTE: It is important not to add the supersampling component to the top cameras as it will break rendering!**
+
 **NOTE 2: Due to the way SRP works, it is not possible to have a supersampled overlay camera without supersampled base camera**
 
 ### How to add an overlay camera with supersampling:
