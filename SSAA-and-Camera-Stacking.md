@@ -13,3 +13,15 @@ In order to make use of camera stacking for built-in pipeline, just add the supe
 |SSAA Base Camera + SSAA Top Camera|:heavy_check_mark:|
 |SSAA Base Camera + Regular Top Camera|:heavy_check_mark:|
 |Regular Base Camera + SSAA Top Camera|:heavy_check_mark:|
+
+### Camera Stacking on URP
+In order to make use of camera stacking for Universal Render Pipeline, **only the base camera needs to have the SuperSampling component added**
+
+**NOTE: It is important not to add the supersampling component to the top cameras as it will break rendering!**
+
+**Supported stacking setups on URP:**
+|Setup|Support|
+|-|-|
+|SSAA Base Camera + SSAA Top Camera|:heavy_check_mark:|
+|SSAA Base Camera + Regular Top Camera|:heavy_check_mark:|
+|Regular Base Camera + SSAA Top Camera|:heavy_x_mark:|
