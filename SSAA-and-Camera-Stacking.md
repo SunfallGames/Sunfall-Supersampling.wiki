@@ -7,7 +7,9 @@ Sunfall Supersampling now supports camera stacking on both **Built-in Pipeline**
 ### Camera Stacking on Built-In Pipeline
 In order to make use of camera stacking for built-in pipeline, just add the super sampling to the cameras you want to supersample and you are good to go!
 
-Supported stacking setups:
-|SSAA Base Camera + SSAA Top Camera|✅|
-|SSAA Base Camera + Regular Top Camera|✅|
-|Regular Base Camera + SSAA Top Camera|✅|
+**Supported stacking setups on Built-In:**
+|Setup|Support|
+|-|-|
+|SSAA Base Camera + SSAA Top Camera|:heavy_check_mark:|
+|SSAA Base Camera + Regular Top Camera|:heavy_check_mark:|
+|Regular Base Camera + SSAA Top Camera|:heavy_check_mark:|
