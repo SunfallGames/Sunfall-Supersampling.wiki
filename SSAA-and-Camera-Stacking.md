@@ -24,4 +24,4 @@ In order to make use of camera stacking for Universal Render Pipeline, **only th
 |-|-|
 |SSAA Base Camera + SSAA Top Camera|:heavy_check_mark:|
 |SSAA Base Camera + Regular Top Camera|:heavy_check_mark:|
-|Regular Base Camera + SSAA Top Camera|:heavy_x_mark:|
+|Regular Base Camera + SSAA Top Camera|:heavy_cross_mark:|
