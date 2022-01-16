@@ -24,6 +24,7 @@ Publisher Page: [Link](https://assetstore.unity.com/publishers/53387)
 * [5. Settings Explained](https://github.com/SunfallGames/Sunfall-Supersampling/wiki/5.-Settings-Explained)
 * [6. SSAA and Post Processing](https://github.com/SunfallGames/Sunfall-Supersampling/wiki/6.-SSAA-and-Post-Processing)
 * [7. SSAA and VR](https://github.com/SunfallGames/Sunfall-Supersampling/wiki/7.-SSAA-and-VR)
+* [8. SSAA and Camera Stacking](https://github.com/SunfallGames/Sunfall-Supersampling/wiki/8.-SSAA-and-Camera-Stacking)
 * [9. Scripting API](https://github.com/SunfallGames/Sunfall-Supersampling/wiki/9.-Scripting-API)
 * [Contact](https://github.com/SunfallGames/Sunfall-Supersampling/wiki/Contact)
 
